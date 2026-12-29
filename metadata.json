@@ -1,0 +1,6 @@
+{
+  "name": "BlockPulse",
+  "description": "SSH into your Minecraft server with a local private key to run a player status script and see who is online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
